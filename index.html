@@ -1,1 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vincent van Gogh - Vida e Obras</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
+        body {
+            background-color: #fcfaf2;
+            color: #1a2a3a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1b365d, #4a777a);
+            color: #f7d154;
+            text-align: center;
+            padding: 4rem 1rem;
+            border-bottom: 6px solid #e5ad24;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            font-family: 'Georgia', serif;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            color: #ffffff;
+            font-style: italic;
+            font-size: 1.3rem;
+            letter-spacing: 0.5px;
+        }
+
+        nav {
+            background-color: #112233;
+            display: flex;
+            justify-content: center;
+            padding: 0.8rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #f7d154;
+            text-decoration: none;
+            padding: 0.5rem 1.5rem;
+            margin: 0 0.5rem;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: #e5ad24;
+            color: #112233;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 2.2fr 1fr;
+            gap: 2.5rem;
+        }
+
+        @media (max-width: 850px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        main {
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-left: 5px solid #4a777a;
+        }
+
+        main h2 {
+            color: #1b365d;
+            font-family: 'Georgia', serif;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e5ad24;
+            padding-bottom: 0.4rem;
+            font-size: 1.8rem;
+        }
+
+        main h2:first-of-type {
+            margin-top: 0;
+        }
+
+        main p {
+            margin-bottom: 1.5rem;
+            text-align: justify;
+            font-size: 1.05rem;
+            color: #334455;
+        }
+
+        .highlight-box {
+            background-color: #f4f7f6;
+            border-left: 4px solid #e5ad24;
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+        }
+
+        aside {
+            background: linear-gradient(180deg, #1b365d, #112233);
+            padding: 2.5rem 2rem;
+            border-radius: 8px;
+            color: #ffffff;
+            height: fit-content;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        aside h3 {
+            color: #f7d154;
+            font-family: 'Georgia', serif;
+            margin-bottom: 1.2rem;
+            font-size: 1.5rem;
+            border-bottom: 1px solid #4a777a;
+            padding-bottom: 0.5rem;
+        }
+
+        aside ul {
+            list-style-type: none;
+        }
+
+        aside li {
+            margin-bottom: 1.2rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            border-bottom: 1px dashed rgba(255,255,255,0.1);
+            padding-bottom: 0.8rem;
+        }
+
+        aside li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        aside strong {
+            color: #f7d154;
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        footer {
+            background-color: #112233;
+            color: #ffffff;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+            font-size: 0.95rem;
+            border-top: 4px solid #e5ad24;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Vincent van Gogh</h1>
+        <p>"Eu sonho a minha pintura e pinto o meu sonho."</p>
+    </header>
+
+    <nav>
+        <a href="#biografia">Biografia</a>
+        <a href="#estilo">O Estilo</a>
+        <a href="#obras">Obras-Primas</a>
+    </nav>
+
+    <div class="container">
+        <div class="grid">
+            <main>
+                <section id="biografia">
+                    <h2>Biografia</h2>
+                    <p>Vincent van Gogh (1853–1890) foi um pintor pós-impressionista holandês cuja obra teve uma influência vasta e profunda na arte do século XX. Apesar de hoje ser considerado um dos maiores génios da história da arte, a sua vida foi marcada por lutas intensas contra a pobreza, o isolamento e problemas de saúde mental.</p>
+                    <p>Produziu mais de duas mil obras de arte em pouco mais de uma década, incluindo cerca de 860 pinturas a óleo, a maior parte delas nos últimos dois anos de sua vida. Van Gogh só vendeu uma única pintura enquanto estava vivo e alcançou a fama apenas após a sua morte.</p>
+                </section>
+
+                <section id="estilo">
+                    <h2>O Estilo Inconfundível</h2>
+                    <p>O trabalho de Van Gogh destaca-se pelo uso de cores vibrantes, pinceladas espessas (técnica conhecida como <em>impasto</em>) e formas dinâmicas. As suas telas não procuravam retratar a realidade de forma fotográfica, mas sim expressar a carga emocional e a perspetiva psicológica do artista.</p>
+                    <div class="highlight-box">
+                        "Em vez de tentar reproduzir fielmente o que tenho diante dos olhos, uso a cor de forma mais arbitrária para me expressar de forma poderosa." — Cartas a Theo van Gogh.
+                    </div>
+                </section>
+
+                <section id="obras">
+                    <h2>Obras-Primas Universais</h2>
+                    <p>Entre as suas pinturas mais célebres, destacam-se:</p>
+                    <p><strong>A Noite Estrelada (1889):</strong> Pintada a partir da janela do seu quarto no hospício de Saint-Rémy-de-Provence, esta obra captura um céu noturno turbulento e cheio de energia através de espirais hipnotizantes.</p>
+                    <p><strong>Os Girassóis (1888):</strong> Uma série de quadros que demonstram a mestria de Van Gogh com as tonalidades de amarelo, celebrando a luz e a vitalidade da natureza.</p>
+                    <p><strong>O Quarto em Arles (1888):</strong> Uma representação do seu próprio espaço pessoal, onde as cores e a perspetiva distorcida evocam uma sensação de repouso e intimidade.</p>
+                </section>
+            </main>
+
+            <aside>
+                <h3>Curiosidades</h3>
+                <ul>
+                    <li>
+                        <strong>O irmão Theo:</strong>
+                        Theo van Gogh, irmão mais novo de Vincent, deu-lhe apoio financeiro e emocional incondicional durante toda a sua carreira. A correspondência detalhada entre os dois é hoje um dos maiores registos biográficos do pintor.
+                    </li>
+                    <li>
+                        <strong>A Orelha Cortada:</strong>
+                        Num dos seus episódios de crise mais famosos, após uma discussão com o pintor Paul Gauguin, Van Gogh cortou parte da sua própria orelha esquerda.
+                    </li>
+                    <li>
+                        <strong>Ritmo Frenético:</strong>
+                        Nos seus períodos de maior estabilidade e inspiração, Vincent chegava a pintar um quadro por dia, capturando a luz natural do sul de França.
+                    </li>
+                    <li>
+                        <strong>Legado Imortal:</strong>
+                        Hoje em dia, os seus quadros estão entre os mais valiosos do mundo, alcançando regularmente valores recorde em leilões internacionais.
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Página de Tributo a Vincent van Gogh. Desenvolvido com admiração pela arte.</p>
+    </footer>
+
+</body>
+</html>
